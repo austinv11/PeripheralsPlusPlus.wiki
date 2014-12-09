@@ -8,3 +8,21 @@ Analyzers are peripherals which are available if [Forestry](http://forestry.seng
 |isMember()|_boolean_ isMember|Returns whether the item placed in the analyzer is an appropriate species to analyze|
 
 ### Species Info Table Keys
+|Bee Analyzers:||Butterfly Analyzers:||Tree Analyzers:|
+|:------------:||:------------------:||:-------------:|
+|type|speciesPrimary|speciesPrimary|
+|speciesPrimary|speciesSecondary|speciesSecondary|
+|speciesSecondary|speed|height|
+|speed|lifespan|fertility|
+|lifespan|metabolism|yield|
+|fertility|fertility|sappiness|
+|nocturnal|nocturnal|matures|
+|tolerantFlyer|tolerantFlyer|fruit|
+|caveDwelling|fireResistant|growth|
+|flower|flower|girth|
+|territory|effect|plant|
+|effect|temperature|effect|
+|temperature|toleranceTemperature||
+|toleranceTemperature|humidity||
+|humidity|toleranceHumidity||
+|toleranceHumidity|||
