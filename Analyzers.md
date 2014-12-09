@@ -8,8 +8,8 @@ Analyzers are peripherals which are available if [Forestry](http://forestry.seng
 |isMember()|_boolean_ isMember|Returns whether the item placed in the analyzer is an appropriate species to analyze|
 
 ### Species Info Table Keys
-|Bee Analyzers:||Butterfly Analyzers:||Tree Analyzers:|
-|:------------:||:------------------:||:-------------:|
+|Bee Analyzers:|Butterfly Analyzers:|Tree Analyzers:|
+|:------------:|:------------------:|:-------------:|
 |type|speciesPrimary|speciesPrimary|
 |speciesPrimary|speciesSecondary|speciesSecondary|
 |speciesSecondary|speed|height|
