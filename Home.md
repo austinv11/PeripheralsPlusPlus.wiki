@@ -6,3 +6,7 @@ Peripherals++ is an addon for [ComputerCraft](http://computercraft.info/) by aus
 In order to install this mod, you must have [MinecraftForge](http://files.minecraftforge.net/) installed on an instance of Minecraft in addition to [ComputerCraft](http://computercraft.info/). You could then download the latest release on the [forum post](http://www.computercraft.info/forums2/index.php?/topic/20903-mc-1710cc-165-peripherals-miscperipherals-reimagined/) or the bleeding edge (sometimes unstable) version on [Jenkins](http://167.114.66.98:8080/job/Peripherals++/) and then install the mod on your Minecraft instance.
 
 ## License 
+This mod is under the GNU GPLv2 license, seen[here](https://github.com/austinv11/PeripheralsPlusPlus/blob/master/LICENSE.md)
+Regarding Modpacks: Go ahead! Put this mod in ALL the modpacks! You just need to do two things:
+1. Credit me, austinv11, as the creator of the mod. You CANNOT take credit where credit is not due.
+2. Let me know that you're putting it in you're modpack (as long as it is a public one)! And no, you don't need to wait for a response from me, I already said yes! I just have a thing for statistics ;)
