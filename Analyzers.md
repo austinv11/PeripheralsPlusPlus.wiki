@@ -3,7 +3,7 @@ Analyzers are peripherals which are available if [Forestry](http://forestry.seng
 
 ## Functions
 | Function | Returns | Description |
-|:--------:|---------|-------------|
+|----------|---------|-------------|
 |analyze()|_table_ speciesInfo|Retrieves information about the species inside the analyzer|
 |isMember()|_boolean_ isMember|Returns whether the item placed in the analyzer is an appropriate species to analyze|
 
