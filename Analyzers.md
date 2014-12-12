@@ -1,4 +1,3 @@
-# Analyzers
 Analyzers are peripherals which are available if [Forestry](http://forestry.sengir.net) is installed. The variants can be used to analyze bees, saplings, and butterflies (if they were pre-analyzed).
 
 ## Functions
