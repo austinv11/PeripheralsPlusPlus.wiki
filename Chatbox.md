@@ -1,5 +1,5 @@
 # Chatbox
-The chatbox is a peripheral which allows for Computers to interface with Minecraft's chat system. It can allow you to send, receive and broadcast chat messages. It can also be crafted with a turtle to make a Chatty Turtle.
+The chatbox is a peripheral which allows for Computers to interface with Minecraft's chat system. It can allow you to send, receive and broadcast chat messages. It can also be crafted with a turtle to make a [Chatty Turtle](https://github.com/austinv11/PeripheralsPlusPlus/wiki/Chatty-Turtle-Upgrade).
 
 ## Events
 | Event | Parameter 1 | Parameter 2 | Parameter 3 | Parameter 4 | Description |
