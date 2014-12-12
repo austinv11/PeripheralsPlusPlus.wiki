@@ -1,2 +1,2 @@
 # List of Turtle Upgrades:
-* Nothing (yet)
+* [Barrel Turtle Upgrade](https://github.com/austinv11/PeripheralsPlusPlus/wiki/Barrel-Turtle-Upgrade)
