@@ -1,0 +1,1 @@
+The Environmentalist Turtle Upgrade is the Turtle variant of the [Environment Scanner](https://github.com/austinv11/PeripheralsPlusPlus/wiki/Environment-Scanner).
