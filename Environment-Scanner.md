@@ -1,4 +1,4 @@
-The Environment Scanner is a peripheral which allows a computer to read info about its current position. It can be crafted with a turtle to make an Environmentalist Turtle.
+The Environment Scanner is a peripheral which allows a computer to read info about its current position. It can be crafted with a turtle to make an [Enivironmentalist Turtle](https://github.com/austinv11/PeripheralsPlusPlus/wiki/Environmentalist-Turtle-Upgrade).
 
 ## Functions
 | Function | Returns | Description |
