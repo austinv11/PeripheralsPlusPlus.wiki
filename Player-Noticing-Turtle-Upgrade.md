@@ -1,0 +1,1 @@
+The Player Noticing Turtle Upgrade is the Turtle equivalent of the [Player Sensor](https://github.com/austinv11/PeripheralsPlusPlus/wiki/Player-Sensor) (minus the events).
