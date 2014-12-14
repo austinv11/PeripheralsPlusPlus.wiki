@@ -1,4 +1,4 @@
-The Ore Dictionary is a peripheral which allows a computer to directly interface with Minecraft Forge's Ore Dictionary. It can be crafted with a Turtle to get an Equivalence Checking Turtle.
+The Ore Dictionary is a peripheral which allows a computer to directly interface with Minecraft Forge's Ore Dictionary. It can be crafted with a Turtle to get an [Equivalence Checking Turtle](https://github.com/austinv11/PeripheralsPlusPlus/wiki/Equivalence-Checking-Turtle-Upgrade).
 
 ## Events
 | Event | Parameter 1 | Parameter 2 | Description |
