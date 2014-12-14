@@ -7,3 +7,4 @@
 * [Player Noticing Turtle Upgrade](https://github.com/austinv11/PeripheralsPlusPlus/wiki/Player-Noticing-Turtle-Upgrade)
 * [Project Red Turtle Upgrades](https://github.com/austinv11/PeripheralsPlusPlus/wiki/Project-Red-Turtle-Upgrades)
 * [Shearing Turtle Upgrade](https://github.com/austinv11/PeripheralsPlusPlus/wiki/Shearing-Turtle-Upgrade)
+* [XP Turtle Upgrade](https://github.com/austinv11/PeripheralsPlusPlus/wiki/XP-Turtle-Upgrade)
