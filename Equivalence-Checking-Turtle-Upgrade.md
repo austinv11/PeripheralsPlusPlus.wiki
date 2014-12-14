@@ -1,0 +1,1 @@
+The Equivalence Checking Turtle Upgrade is the Turtle variant of the [Ore Dictionary](https://github.com/austinv11/PeripheralsPlusPlus/wiki/Ore-Dictionary) block. 
