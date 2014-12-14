@@ -1,4 +1,4 @@
-The Player Sensor is a peripheral which allows a computer to detect players. It can be crafted with a Turtle to get an Player Noticing Turtle.
+The Player Sensor is a peripheral which allows a computer to detect players. It can be crafted with a Turtle to get an [Player Noticing Turtle](https://github.com/austinv11/PeripheralsPlusPlus/wiki/Player-Noticing-Turtle-Upgrade).
 
 ## Events
 | Event | Parameter 1 | Parameter 2 | Description |
