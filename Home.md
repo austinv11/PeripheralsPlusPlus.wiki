@@ -1,4 +1,4 @@
-# Welcome to the Peripherals++ wiki!
+<div style="text-align:center"><img src ="http://puu.sh/dI75E/00b86b5a14.png" /></div>
 ## About Peripherals++
 Peripherals++ is an addon for [ComputerCraft](http://computercraft.info/) by austinv11. It is was created to fill the vacuum left behind by RichardG when he abandoned his mod, [MiscPeripherals](http://www.computercraft.info/forums2/index.php?/topic/4587-cc153mc152-miscperipherals-33/). This mod aims to be a pseudo-port of MiscPeripherals, as well as adding original mechanics too!
 
