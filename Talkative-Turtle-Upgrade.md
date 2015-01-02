@@ -1,0 +1,1 @@
+The Chatty Turtle Upgrade is the turtle equivalent of the [Speaker Peripheral](https://github.com/austinv11/PeripheralsPlusPlus/wiki/Speaker).
