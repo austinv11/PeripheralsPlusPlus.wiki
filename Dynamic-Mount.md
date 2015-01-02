@@ -9,7 +9,7 @@ This is open-sourced for a reason, community participation is much appreciated! 
 * The program should not utilize the http api or any other features which are not enabled by default
 
 **Submissions**
-* There are two ways to submit; posting on the forum post or submitting an issue with your program (with a [Program] tag in the title)
+* There are two ways to submit; posting on the [forum post](http://www.computercraft.info/forums2/index.php?/topic/20903-) or submitting an issue with your program (with a [Program] tag in the title)
 * While I know mistakes can happen _please_ debug your programs
 
 **Maintenance**
