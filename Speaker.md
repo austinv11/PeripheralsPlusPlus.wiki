@@ -1,4 +1,4 @@
-The speaker is a peripheral which allows for Computers to talk (literally)! It interfaces directly with the Google Translate Text-to-Speech system, allowing you to speak with different language-based voices. It can also be crafted with a turtle to make a Talkative Turtle.
+The speaker is a peripheral which allows for Computers to talk (literally)! It interfaces directly with the Google Translate Text-to-Speech system, allowing you to speak with different language-based voices. It can also be crafted with a turtle to make a [Talkative Turtle](https://github.com/austinv11/PeripheralsPlusPlus/wiki/Talkative-Turtle-Upgrade).
 
 ## Events
 | Event | Parameter 1 | Parameter 2 | Parameter 3 | Description |
