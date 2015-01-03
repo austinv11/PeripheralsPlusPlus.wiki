@@ -1,4 +1,4 @@
-Peripherals++ will automagically mount various sample and full-featured programs which either demonstrate the features of certain peripherals or just do something neat ;). The programs mounted are dependent upon the peripheral(s) attached to a given computer. These programs are automatically updated when Minecraft is launched, so you never need to update the mod to get up-to-date programs.
+Peripherals++ will automagically mount various sample and full-featured programs which either demonstrate the features of certain peripherals or just do something neat ;). The programs mounted are dependent upon the peripheral(s) attached to a given computer under the "ppp" directory. These programs are automatically updated when Minecraft is launched, so you never need to update the mod to get up-to-date programs.
 
 ## Submitting Programs
 This is open-sourced for a reason, community participation is much appreciated! If you want to show off a cool program which utilizes features added by my mod just follow the requirements below and you might be able to see your program included with the mod! Just note that I may modify your program if the need arises.
