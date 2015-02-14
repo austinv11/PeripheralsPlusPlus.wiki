@@ -16,4 +16,4 @@ The Antenna is a peripheral which expands the wireless capabilities of computers
 | Function | Returns | Description |
 |----------|---------|-------------|
 |getPlayers()|_table_ players|Lists all the players currently wearing a smart helmet linked to the antenna|
-|getHUD(_string_ player)|_object_ helmetHandle|Returns an object representing the given player's smart helmet, see the [Smart Helmets]() for info on how to use this|
+|getHUD(_string_ player)|_object_ helmetHandle|Returns an object representing the given player's smart helmet HUD, see the [Smart Helmets]() for info on how to use this|
