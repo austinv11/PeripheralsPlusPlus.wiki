@@ -8,4 +8,4 @@ The speaker is a peripheral which allows for Computers to talk (literally)! It i
 ## Functions
 | Function | Returns | Description |
 |----------|---------|-------------|
-|speak(_string_ text, [_number_ range, [string language]])|_string_ message, _string_ language|Synthesizes a message to play to nearby players|
+|speak(_string_ text, [_number_ range, [_string_ languageAccent[, _boolean_ pauseComputerUntilSpeechComplete]]])|_string_ message, _string_ languageAccent|Synthesizes a message to play to nearby players|
