@@ -1,10 +1,10 @@
-The Antenna is a peripheral which expands the wireless capabilities of computers. It currently has two uses; communicating with [Satellites]() and communicating with [Smart Helmets](). 
+The Antenna is a peripheral which expands the wireless capabilities of computers. It currently has two uses; communicating with [Satellites](https://github.com/austinv11/PeripheralsPlusPlus/wiki/Satellites) and communicating with [Smart Helmets](). 
 
 ## Satellite Functions
 | Function | Returns | Description |
 |----------|---------|-------------|
 |listSatellites()|_table_ satellites|Gets all the currently orbiting satellites in the world, table uses the keys: id, x, y, z, upgrade, addons|
-|connectToSatelliteById(_number_ id)|_object_ satelliteHandle|Returns an object representing the given satellite, see the [Satellites]() for info on how to use this|
+|connectToSatelliteById(_number_ id)|_object_ satelliteHandle|Returns an object representing the given satellite, see the [Satellites](https://github.com/austinv11/PeripheralsPlusPlus/wiki/Satellites) for info on how to use this|
 
 ## Satellite Events
 | Event | Parameter 1 | Parameter 2 | Parameter 3 | Parameter 4 | Parameter 5 | Parameter 6 |Description |
