@@ -1,0 +1,1 @@
+The Musical Turtle Upgrade is the Turtle equivalent of the [Iron Note Block](https://github.com/austinv11/PeripheralsPlusPlus/wiki/Iron-Note-Block).
