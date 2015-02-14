@@ -14,5 +14,5 @@ A smart helmet HUD works with a stack (or technically 'Deque') based system. Mea
 |drawVerticalLine(_number_ x1, _number_ y1, _number_ y2, _number_ color)|_nil_|Draws a vertical line|
 |sync()|_nil_|Overwrites the player's render stack with the current one **Note:** Clears the current stack|
 |clear()|_nil_|Clears the player's render stack **Note:** Clears the current stack|
-|add()|_nil_|Adds the current render stack to the player's one **Note:** Clears the current stack|
+|add()|_nil_|Adds to the current render stack to the player's one **Note:** Clears the current stack|
 |getColorFromRGB(_number_ red, _number_ green, _number_ blue[, _number_ alpha])|_number_ colorValue|Computes a color value from the given rgb (and a) values|
