@@ -2,6 +2,7 @@ Smart helmets allow for computers to directly interact with a player. In order t
 
 ## Smart Helmet HUD functions
 A smart helmet HUD works with a stack (or technically 'Deque') based system. Meaning that you create a list of instructions, which are then synced to the player and are run in a FIFO ("First In First Out") order. 
+
 | Function | Returns | Description |
 |----------|---------|-------------|
 |getResolution()|_number_ width, _number_ height|Gets the screen resolution of the smart helmet wearer in question|
