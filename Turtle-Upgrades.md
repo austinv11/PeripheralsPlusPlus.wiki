@@ -9,4 +9,5 @@
 * [Project Red Turtle Upgrades](https://github.com/austinv11/PeripheralsPlusPlus/wiki/Project-Red-Turtle-Upgrades)
 * [Shearing Turtle Upgrade](https://github.com/austinv11/PeripheralsPlusPlus/wiki/Shearing-Turtle-Upgrade)
 * [Talkative Turtle Upgrade](https://github.com/austinv11/PeripheralsPlusPlus/wiki/Talkative-Turtle-Upgrade)
+* [Thirsty Turtle Upgrade](https://github.com/austinv11/PeripheralsPlusPlus/wiki/Thirsty-Turtle-Upgrade)
 * [XP Turtle Upgrade](https://github.com/austinv11/PeripheralsPlusPlus/wiki/XP-Turtle-Upgrade)
