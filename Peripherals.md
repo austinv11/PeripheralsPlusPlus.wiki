@@ -1,4 +1,5 @@
 * [Analyzers](https://github.com/austinv11/PeripheralsPlusPlus/wiki/Analyzers)
+* [Antenna](https://github.com/austinv11/PeripheralsPlusPlus/wiki/Antenna)
 * [Chatbox](https://github.com/austinv11/PeripheralsPlusPlus/wiki/Chatbox)
 * [Environment Scanner](https://github.com/austinv11/PeripheralsPlusPlus/wiki/Environment-Scanner)
 * [Iron Note Block](https://github.com/austinv11/PeripheralsPlusPlus/wiki/Iron-Note-Block)
