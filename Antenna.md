@@ -1,0 +1,19 @@
+The Antenna is a peripheral which expands the wireless capabilities of computers. It currently has two uses; communicating with [Satellites]() and communicating with [Smart Helmets](). 
+
+## Satellite Functions
+| Function | Returns | Description |
+|----------|---------|-------------|
+|listSatellites()|_table_ satellites|Gets all the currently orbiting satellites in the world, table uses the keys: id, x, y, z, upgrade, addons|
+|connectToSatelliteById(_number_ id)|_object_ satelliteHandle|Returns an object representing the given satellite, see the [Satellites]() for info on how to use this|
+
+## Satellite Events
+| Event | Parameter 1 | Parameter 2 | Parameter 3 | Parameter 4 | Parameter 5 | Parameter 6 |Description |
+|-------|-------------|-------------|-------------|-------------|-------------|-------------|------------|
+|satelliteCrash|"satelliteCrash"|_number_ id|_number_ x|_number_ y|_number_ z|_number_ dimension|This event is fired when a satellite crashes|
+|satelliteLaunch|"satelliteLaunch"|_number_ x|_number_ y|_number_ z|_number_ dimension|This event is fired when a satellite is launched|
+
+## Smart Helmet Functions
+| Function | Returns | Description |
+|----------|---------|-------------|
+|getPlayers()|_table_ players|Lists all the players currently wearing a smart helmet linked to the antenna|
+|getHUD(_string_ player)|_object_ helmetHandle|Returns an object representing the given player's smart helmet, see the [Smart Helmets]() for info on how to use this|
