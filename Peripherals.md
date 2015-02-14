@@ -1,6 +1,7 @@
 * [Analyzers](https://github.com/austinv11/PeripheralsPlusPlus/wiki/Analyzers)
 * [Chatbox](https://github.com/austinv11/PeripheralsPlusPlus/wiki/Chatbox)
 * [Environment Scanner](https://github.com/austinv11/PeripheralsPlusPlus/wiki/Environment-Scanner)
+* [Iron Note Block](https://github.com/austinv11/PeripheralsPlusPlus/wiki/Iron-Note-Block)
 * [ME Bridge](https://github.com/austinv11/PeripheralsPlusPlus/wiki/ME-Bridge)
 * [Ore Dictionary](https://github.com/austinv11/PeripheralsPlusPlus/wiki/Ore-Dictionary)
 * [Peripheral Container](https://github.com/austinv11/PeripheralsPlusPlus/wiki/Peripheral-Container)
