@@ -3,6 +3,7 @@
 * [Environmentalist Turtle Upgrade](https://github.com/austinv11/PeripheralsPlusPlus/wiki/Environmentalist-Turtle-Upgrade)
 * [Equivalence Checking Turtle Upgrade](https://github.com/austinv11/PeripheralsPlusPlus/wiki/Equivalence-Checking-Turtle-Upgrade)
 * [Feeding Turtle Upgrade](https://github.com/austinv11/PeripheralsPlusPlus/wiki/Feeding-Turtle-Upgrade)
+* [Musical Turtle Upgrade](https://github.com/austinv11/PeripheralsPlusPlus/wiki/Musical-Turtle-Upgrade)
 * [Navigational Turtle Upgrade](https://github.com/austinv11/PeripheralsPlusPlus/wiki/Navigational-Turtle-Upgrade)
 * [Player Noticing Turtle Upgrade](https://github.com/austinv11/PeripheralsPlusPlus/wiki/Player-Noticing-Turtle-Upgrade)
 * [Project Red Turtle Upgrades](https://github.com/austinv11/PeripheralsPlusPlus/wiki/Project-Red-Turtle-Upgrades)
