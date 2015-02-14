@@ -2,6 +2,7 @@
 * [Chatbox](https://github.com/austinv11/PeripheralsPlusPlus/wiki/Chatbox)
 * [Environment Scanner](https://github.com/austinv11/PeripheralsPlusPlus/wiki/Environment-Scanner)
 * [Ore Dictionary](https://github.com/austinv11/PeripheralsPlusPlus/wiki/Ore-Dictionary)
+* [Peripheral Container](https://github.com/austinv11/PeripheralsPlusPlus/wiki/Peripheral-Container)
 * [Player Sensor](https://github.com/austinv11/PeripheralsPlusPlus/wiki/Player-Sensor)
 * [Speaker](https://github.com/austinv11/PeripheralsPlusPlus/wiki/Speaker)
 * [Turtle Teleporters](https://github.com/austinv11/PeripheralsPlusPlus/wiki/Turtle-Teleporter)
