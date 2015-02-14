@@ -1,4 +1,4 @@
-The Iron Block is a computer controllable note block. This can be crafted with a turtle to make a Musical Turtle.
+The Iron Block is a computer controllable note block. This can be crafted with a turtle to make a [Musical Turtle](https://github.com/austinv11/PeripheralsPlusPlus/wiki/Musical-Turtle-Upgrade).
 
 ## Functions
 | Function | Returns | Description |
