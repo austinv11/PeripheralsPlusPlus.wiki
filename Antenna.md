@@ -22,5 +22,5 @@ The Antenna is a peripheral which expands the wireless capabilities of computers
 ## Labeling Functions
 | Function | Returns | Description |
 |----------|---------|-------------|
-|setLabel(_string_ label)|nil|Sets a new label for the antenna|
+|setLabel(_string_ label)|_nil_|Sets a new label for the antenna|
 |getLabel()|_string_ label|Returns the current label of the antenna|
