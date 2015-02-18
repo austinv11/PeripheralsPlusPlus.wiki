@@ -17,3 +17,10 @@ The Antenna is a peripheral which expands the wireless capabilities of computers
 |----------|---------|-------------|
 |getPlayers()|_table_ players|Lists all the players currently wearing a smart helmet linked to the antenna|
 |getHUD(_string_ player)|_object_ helmetHandle|Returns an object representing the given player's smart helmet HUD, see the [Smart Helmets](https://github.com/austinv11/PeripheralsPlusPlus/wiki/Smart-Helmets) for info on how to use this|
+
+
+## Labeling Functions
+| Function | Returns | Description |
+|----------|---------|-------------|
+|setLabel(_string_ label)|nil|Sets a new label for the antenna|
+|getLabel()|_string_ label|Returns the current label of the antenna|
