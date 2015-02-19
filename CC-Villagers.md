@@ -3,7 +3,7 @@ The ComputerCraft villagers will randomly trade different ComputerCraft-related 
 ## Trades
 The following are all of the possible trades given by the ComputerCraft villager
 
-| Function | Returns |
+| Buys | Sells |
 |----------|---------|
 |Floppy Disk + 3 Emeralds|Dungeon Disk|
 |Basic Computer + 1 Emerald|Advanced Computer|
