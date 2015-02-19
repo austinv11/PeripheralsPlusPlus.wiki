@@ -12,5 +12,5 @@ The following are all of the possible trades given by the ComputerCraft villager
 |Basic Portable Computer + 1 Emerald|Advanced Portable Computer|
 |Basic Computer + 2 Emeralds|Basic Turtle|
 |Advanced Computer + 2 Emeralds|Advanced Turtle|
-|64 Emeralds|Portable Computer|
+|64 Emeralds|Pineapple UPhone! .0007 milimeters thinner than the current portable computers for a cheap price of only 64 emeralds!|
 |Paper + Emerald|ComputerCraft Lore Book|
