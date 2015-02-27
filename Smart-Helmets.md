@@ -1,4 +1,4 @@
-Smart helmets allow for computers to directly interact with a player. In order to be able to use a smart helmet, right click a smart helmet onto an antenna to link it to that antenna. Currently, all the smart helmet does is let you interact with the wearer's HUD
+Smart helmets allow for computers to directly interact with a player. In order to be able to use a smart helmet, right click a smart helmet onto an [antenna](https://github.com/austinv11/PeripheralsPlusPlus/wiki/Antenna) to link it to that antenna. Currently, all the smart helmet does is let you interact with the wearer's HUD
 
 The smart helmet item's description (in the tooltip) will be the connected antenna's label. If no label has been set for the antenna, the description will instead be the UUID of the connected antenna. 
 
