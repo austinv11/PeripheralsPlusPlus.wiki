@@ -1,4 +1,4 @@
-The Feeding Turtle Upgrade is an upgrade which allows Turtles to breed animals.
+The Feeding Turtle Upgrade is an upgrade which allows Turtles to breed animals. It is crafted with Feeder Upgrade. 
 
 ## Functions
 | Function | Returns | Description |
