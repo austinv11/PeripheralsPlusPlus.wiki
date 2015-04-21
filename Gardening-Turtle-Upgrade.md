@@ -1,4 +1,4 @@
-The Gardening Turtle Upgrade is a turtle upgrade which allows turtles to get how grown a crop is as a percentage and use bonemeal on plants.
+The Gardening Turtle Upgrade is a turtle upgrade which allows turtles to get how grown a crop is as a percentage and use bonemeal on plants. It is crafted with wheat seeds and a turtle. 
 
 ## Functions
 | Function | Returns | Description |
