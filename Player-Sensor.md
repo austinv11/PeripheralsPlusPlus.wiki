@@ -8,5 +8,5 @@ The Player Sensor is a peripheral which allows a computer to detect players. It 
 ## Functions
 | Function | Returns | Description |
 |----------|---------|-------------|
-|getNearbyPlayers([_number_ range])|_table_ players|Returns nearby players in the form of a table, this table contains other tables with the keys "player" and "distance"|
-|getAllPlayers([_boolean_ limitToCurrentWorld])|_table_ players|Returns a list of all players currently on the server (or within the current world if set to)|
+|getNearbyPlayers(_number_ range)|_table_ players|Returns nearby players in the form of a table, this table contains other tables with the keys "player" and "distance"|
+|getAllPlayers(_boolean_ limitToCurrentWorld)|_table_ players|Returns a list of all players currently on the server (or within the current world if set to)|
