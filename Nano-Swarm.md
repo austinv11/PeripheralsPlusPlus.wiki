@@ -116,8 +116,8 @@ Functions exclusive players.
 		</tbody>
 	</table>
 
-	##Mob-Only Functions
-	Functions exclusive to mobs.
+##Mob-Only Functions
+Functions exclusive to mobs.
 	<table>
 		<thead>
 			<tr>
