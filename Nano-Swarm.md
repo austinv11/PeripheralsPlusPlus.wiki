@@ -92,12 +92,12 @@ Functions exclusive players.
 				<td>Simulates the releasing of the passed key for the player.</td>
 			</tr>
 			<tr>
-				<td>mouseMove(<em>number</em> x <em>number</em> y)</td>
+				<td>mouseMove(<em>number</em> x, <em>number</em> y)</td>
 				<td><em>nil</em></td>
 				<td>Moves the player's mouse to the passed coordinates.</td>
 			</tr>
 			<tr>
-				<td>whisper()<em>string</em> message <em>string</em> senderName</td>
+				<td>whisper(<em>string</em> message, <em>string</em> senderName)</td>
 				<td><em>nil</em></td>
 				<td>Whispers the passed message to the player. It will appear to come from the passed sender name.</td>
 			</tr>
