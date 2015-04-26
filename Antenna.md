@@ -1,4 +1,5 @@
-The Antenna is a peripheral which expands the wireless capabilities of computers. It currently has two uses; communicating with [Satellites](https://github.com/austinv11/PeripheralsPlusPlus/wiki/Satellites) and communicating with [Smart Helmets](https://github.com/austinv11/PeripheralsPlusPlus/wiki/Smart-Helmets). 
+The Antenna is a peripheral which expands the wireless capabilities of computers. It currently has three uses: communicating with [Satellites](https://github.com/austinv11/PeripheralsPlusPlus/wiki/Satellites) and communicating with [Smart Helmets](https://github.com/austinv11/PeripheralsPlusPlus/wiki/Smart-Helmets) and
+communicating with [Nano Swarms](https://github.com/austinv11/PeripheralsPlusPlus/wiki/Nano-Swarm).
 
 ## Satellite Functions
 | Function | Returns | Description |
@@ -18,6 +19,28 @@ The Antenna is a peripheral which expands the wireless capabilities of computers
 |getPlayers()|_table_ players|Lists all the players currently wearing a smart helmet linked to the antenna|
 |getHUD(_string_ player)|_object_ helmetHandle|Returns an object representing the given player's smart helmet HUD, see the [Smart Helmets](https://github.com/austinv11/PeripheralsPlusPlus/wiki/Smart-Helmets) for info on how to use this|
 
+## Nano Swarm Functions
+<table>
+  <thead>
+    <tr>
+      <th>Function</th>
+      <th>Returns</th>
+      <th>Description</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>getInfectionEntites()</td>
+      <td><em>table</em> entities</td>
+      <td>Returns a list containing the entity IDs for all entities currently infected by a nanobot swarm.</td>
+    </tr>
+    <tr>
+      <td>getInfectedEntity()</td>
+      <td><em>object</em> entity</td>
+      <td>Returns an object representing the infected entity.</td>
+    </tr>
+  </tbody>
+</table>
 
 ## Labeling Functions
 | Function | Returns | Description |
