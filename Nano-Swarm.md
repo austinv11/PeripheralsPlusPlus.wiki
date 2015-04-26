@@ -46,7 +46,7 @@ Functions accessable for both mobs and players.
 	</table>
 
 ##Player-Only Functions
-Functions only accessable for players.
+Functions exclusive players.
 <table>
 		<thead>
 			<tr>
@@ -100,6 +100,50 @@ Functions only accessable for players.
 				<td>whisper()<em>string</em> message <em>string</em> senderName</td>
 				<td><em>nil</em></td>
 				<td>Whispers the passed message to the player. It will appear to come from the passed sender name.</td>
+			</tr>
+		</tbody>
+	</table>
+
+##Mob-Only Functions
+Functions exclusive to mobs.
+<table>
+		<thead>
+			<tr>
+				<th>Function</th>
+				<th>Returns</th>
+				<th>Description</th>
+			</tr>
+		</thead>
+		<tbody>
+			<tr>
+				<td>getEntityName()</td>
+				<td><em>string</em> name</td>
+				<td>Returns the class name of the entity.</td>
+			</tr>
+			<tr>
+				<td>setTarget(<em>string</em>/<em>number</em> name/x <em>number</em> y <em>number</em> z)</td>
+				<td><em>nil</em></td>
+				<td>Sets the target of the entity. Either pass a player's name or the coordinates the target.</td>
+			</tr>
+			<tr>
+				<td>setAttackTarget(<em>string</em>/<em>number</em> name/x <em>number</em> y <em>number</em> z)</td>
+				<td><em>nil</em></td>
+				<td>Sets the attack target of the entity. Either pass a player's name or the coordinates the target.</td>
+			</tr>
+			<tr>
+				<td>setMovementTarget(<em>string</em>/<em>number</em> name/x <em>number</em> y <em>number</em> z)</td>
+				<td><em>nil</em></td>
+				<td>Sets the movement target of the entity. Either pass a player's name or the coordinates the target.</td>
+			</tr>
+			<tr>
+				<td>setTurnAngle(<em>number</em> rotation)</td>
+				<td><em>nil</em></td>
+				<td>Sets the entity's rotation yaw.</td>
+			</tr>
+			<tr>
+				<td>toggleJumping()</td>
+				<td><em>nil</em></td>
+				<td>Toggles jumping for the entity.</td>
 			</tr>
 		</tbody>
 	</table>
