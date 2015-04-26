@@ -1,6 +1,6 @@
 A Nano Swarm is a throwable entity that will infect the first mob it touches. After infecting the mob, a player can control what the infected mob does by communicating with the nano swarm through an [antenna](https://github.com/austinv11/PeripheralsPlusPlus/wiki/Antenna). Before a nano swarm can be thrown, it first must be linked to an antenna. To do this, simply right click on an antenna with the swarm in your hand.
 
-Many attribues of the infected entity can be accessed through the nano swarm. 
+Many attribues and actions for the infected entity can be accessed through the nano swarm. 
 ##Functions
 Functions accessable for both mobs and players.
 <table>
