@@ -2,6 +2,7 @@ A Nano Swarm is a throwable entity that will infect the first mob it touches. Af
 
 Many attribues of the infected entity can be accessed through the nano swarm. 
 ##Attributes
+Attributes accessable for both mobs and players.
 <table>
 		<thead>
 			<tr>
@@ -40,6 +41,65 @@ Many attribues of the infected entity can be accessed through the nano swarm.
 				<td>getDisplayName()</td>
 				<td><em>string</em> name</td>
 				<td>Returns the entity's display name.</td>
+			</tr>
+		</tbody>
+	</table>
+
+##Player-Only Attributes
+Attribues that only accessable for players.
+<table>
+		<thead>
+			<tr>
+				<th>Function</th>
+				<th>Returns</th>
+				<th>Description</th>
+			</tr>
+		</thead>
+		<tbody>
+			<tr>
+				<td>getPlayerName()</td>
+				<td><em>string</em> name</td>
+				<td>Returns the player's name.</td>
+			</tr>
+			<tr>
+				<td>getUUID()</td>
+				<td><em>string</em> UUID</td>
+				<td>Returns the player's UUID.</td>
+			</tr>
+			<tr>
+				<td>getHunger()</td>
+				<td><em>number</em> foodLevel</td>
+				<td>Returns the player's current food level (hunger).</td>
+			</tr>
+			<tr>
+				<td>click(<em>number</em> button)</td>
+				<td><em>nil</em></td>
+				<td>Simulates a left click for the player.</td>
+			</tr>
+			<tr>
+				<td>clickRelease(<em>number</em> button)</td>
+				<td><em>nil</em></td>
+				<td>Simulates the releasing of the left mouse button for the player.</td>
+			</tr>
+			<tr>
+				<td>keyPress(<em>string</em> key)</td>
+				<td><em>nil</em></td>
+				<td>Simulates a key press for the player.</td>
+			</tr>
+			<tr>
+				<td>keyRelease(<em>string</em> key)</td>
+				<td><em>nil</em></td>
+				<td>Simulates the releasing of the passed key for the player.</td>
+			</tr>
+			<tr>
+				<td>mouseMove(<em>number</em> x <em>number</em> y)</td>
+				<td><em>nil</em></td>
+				<td>Moves the player's mouse to the passed coordinates.</td>
+			</tr>
+			<tr>
+				<td>whisper()<em>string</em> message <em>string</em> senderName</td>
+				<td><em>nil</em></td>
+				<td>Whispers the passed message to the player. It will appear to come from the passed sender name.</td>
 			</tr>
 		</tbody>
 	</table>
