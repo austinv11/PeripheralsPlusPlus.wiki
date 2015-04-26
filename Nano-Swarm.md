@@ -18,22 +18,22 @@ Many attribues of the infected entity can be accessed through the nano swarm.
 			</tr>
 			<tr>
 				<td>getHealth()</td>
-				<td><em>number</em> health<td>
+				<td><em>number</em> health</td>
 				<td>Returns the entity's current health.</td>
 			</tr>
 			<tr>
 				<td>getMaxHealth()</td>
-				<td><em>number</em> maxHealth<td>
+				<td><em>number</em> maxHealth</td>
 				<td>Returns the entity's maximum health.</td>
 			</tr>
 			<tr>
 				<td>isDead()</td>
-				<td><em>boolean</em> isDead<td>
+				<td><em>boolean</em> isDead</td>
 				<td>Returns whether or not the entity is dead.</td>
 			</tr>
 			<tr>
 				<td>getRemainingBots()</td>
-				<td><em>number</em> remainingBots<td>
+				<td><em>number</em> remainingBots</td>
 				<td>Returns the number of nanobots left in the entity.</td>
 			</tr>
 			<tr>
@@ -43,4 +43,3 @@ Many attribues of the infected entity can be accessed through the nano swarm.
 			</tr>
 		</tbody>
 	</table>
-
