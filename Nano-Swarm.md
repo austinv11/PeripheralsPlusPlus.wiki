@@ -18,6 +18,16 @@ Functions accessable for both mobs and players.
 				<td>Returns whether or not the entity is a player.</td>
 			</tr>
 			<tr>
+				<td>hurt()</td>
+				<td><em>boolean</em> success</td>
+				<td>Hurts the entity.</td>
+			</tr>
+			<tr>
+				<td>heal()</td>
+				<td><em>boolean</em> success</td>
+				<td>Heals the entity.</td>
+			</tr>
+			<tr>
 				<td>getHealth()</td>
 				<td><em>number</em> health</td>
 				<td>Returns the entity's current health.</td>
@@ -44,10 +54,10 @@ Functions accessable for both mobs and players.
 			</tr>
 		</tbody>
 	</table>
-
-##Player-Only Functions
-Functions exclusive players.
-<table>
+	
+	##Player-Only Functions
+	Functions exclusive players.
+	<table>
 		<thead>
 			<tr>
 				<th>Function</th>
@@ -98,15 +108,15 @@ Functions exclusive players.
 			</tr>
 			<tr>
 				<td>whisper(<em>string</em> message, <em>string</em> senderName)</td>
-				<td><em>nil</em></td>
+				<td><em>boolean</em> success</td>
 				<td>Whispers the passed message to the player. It will appear to come from the passed sender name.</td>
 			</tr>
 		</tbody>
 	</table>
 
-##Mob-Only Functions
-Functions exclusive to mobs.
-<table>
+	##Mob-Only Functions
+	Functions exclusive to mobs.
+	<table>
 		<thead>
 			<tr>
 				<th>Function</th>
@@ -142,7 +152,7 @@ Functions exclusive to mobs.
 			</tr>
 			<tr>
 				<td>toggleJumping()</td>
-				<td><em>nil</em></td>
+				<td><em>boolean</em> success</td>
 				<td>Toggles jumping for the entity.</td>
 			</tr>
 		</tbody>
