@@ -121,17 +121,17 @@ Functions exclusive to mobs.
 				<td>Returns the class name of the entity.</td>
 			</tr>
 			<tr>
-				<td>setTarget(<em>string</em>/<em>number</em> name/x <em>number</em> y <em>number</em> z)</td>
+				<td>setTarget(<em>string</em>/<em>number</em> name/x, <em>number</em> y, <em>number</em> z)</td>
 				<td><em>nil</em></td>
 				<td>Sets the target of the entity. Either pass a player's name or the coordinates the target.</td>
 			</tr>
 			<tr>
-				<td>setAttackTarget(<em>string</em>/<em>number</em> name/x <em>number</em> y <em>number</em> z)</td>
+				<td>setAttackTarget(<em>string</em>/<em>number</em> name/x, <em>number</em> y, <em>number</em> z)</td>
 				<td><em>nil</em></td>
 				<td>Sets the attack target of the entity. Either pass a player's name or the coordinates the target.</td>
 			</tr>
 			<tr>
-				<td>setMovementTarget(<em>string</em>/<em>number</em> name/x <em>number</em> y <em>number</em> z)</td>
+				<td>setMovementTarget(<em>string</em>/<em>number</em> name/x, <em>number</em> y, <em>number</em> z)</td>
 				<td><em>nil</em></td>
 				<td>Sets the movement target of the entity. Either pass a player's name or the coordinates the target.</td>
 			</tr>
