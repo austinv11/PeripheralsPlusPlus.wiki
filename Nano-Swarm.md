@@ -38,7 +38,7 @@ Many attribues of the infected entity can be accessed through the nano swarm.
 			</tr>
 			<tr>
 				<td>getDisplayName()</td>
-				<td><em>string</em> name<td>
+				<td><em>string</em> name</td>
 				<td>Returns the entity's display name.</td>
 			</tr>
 		</tbody>
