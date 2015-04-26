@@ -58,7 +58,7 @@ Functions accessable for both mobs and players.
 
 
 ##Player-Only Functions
-Functions exclusive players.
+Functions exclusive to players.
 	<table>
 		<thead>
 			<tr>
