@@ -30,7 +30,7 @@ communicating with [Nano Swarms](https://github.com/austinv11/PeripheralsPlusPlu
   </thead>
   <tbody>
     <tr>
-      <td>getInfectionEntites()</td>
+      <td>getInfectedEntites()</td>
       <td><em>table</em> entities</td>
       <td>Returns a list containing the entity IDs for all entities currently infected by a nanobot swarm.</td>
     </tr>
