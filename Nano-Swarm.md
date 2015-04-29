@@ -86,7 +86,7 @@ Functions exclusive to players.
 			<tr>
 				<td>click(<em>number</em> button)</td>
 				<td><em>nil</em></td>
-				<td>Simulates a left click for the player.</td>
+				<td>Simulates a click for the player.</td>
 			</tr>
 			<tr>
 				<td>clickRelease(<em>number</em> button)</td>
