@@ -1,4 +1,4 @@
-The player interface allows interaction with a player's inventory. To interact with a player's inventory, a permissions card for that player must be placed inside the interface.
+The player interface allows interaction with a player's inventory. To interact with a player's inventory, a [permissions card](https://github.com/austinv11/PeripheralsPlusPlus/wiki/Permissions-Card) for that player must be placed inside the interface.
 
 ##Interface Functions
 <table>
