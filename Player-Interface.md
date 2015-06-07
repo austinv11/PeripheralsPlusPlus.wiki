@@ -56,7 +56,17 @@ The player interface allows interaction with a player's inventory. To interact w
     <tr>
       <td>retrieveFromSlot(<em>number</em> slotNum, <em>number</em> amount)</td>
       <td><em>boolean</em> success</td>
-      <td>Retrieves an itemstack from the player's inventory and puts it in the outputside inventory.</td>
+      <td>Retrieves an itemstack from the player's inventory and puts it in the output side inventory.</td>
+    </tr>
+    <tr>
+      <td>pushToSlot(<em>number</em> toSlot, <em>number</em> fromSlot, <em>number</em> amount)</td>
+      <td><em>boolean</em> success</td>
+      <td>Pushes an itemstack to the player's inventory to the specified slot from the input side inventory.</td>
+    </tr>
+    <tr>
+      <td>push(<em>number</em> fromSlot, <em>number</em> amount)</td>
+      <td><em>boolean</em> success</td>
+      <td>Pushes an itemstack to the player's inventory from the input side inventory.</td>
     </tr>
   </tbody>
 </table>
