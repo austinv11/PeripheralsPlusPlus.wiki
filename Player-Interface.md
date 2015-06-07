@@ -21,11 +21,6 @@ The player interface allows interaction with a player's inventory. To interact w
       <td>Sets the output side of the player interface to the passed direction. (north, south, east, west)</td>
     </tr>
     <tr>
-      <td>setOutputSide(<em>string</em> direction)</td>
-      <td><em>nil</em></td>
-      <td>Sets the output side of the player interface to the passed direction. (north, south, east, west)</td>
-    </tr>
-    <tr>
       <td>setInputSide(<em>string</em> direction)</td>
       <td><em>nil</em></td>
       <td>Sets the input side of the player interface to the passed direction. (north, south, east, west)</td>
