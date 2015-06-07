@@ -39,3 +39,24 @@ The player interface allows interaction with a player's inventory. To interact w
 </table>
 
 ##Player Inventory Functions
+<table>
+  <thead>
+    <tr>
+      <th>Function</th>
+      <th>Returns</th>
+      <th>Description</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>getStackInSlot(<em>number</em> slotNum)</td>
+      <td><em>table</em> itemstack</td>
+      <td>Returns a table with information about the stack in the passed slot of the player's inventory.</td>
+    </tr>
+    <tr>
+      <td>retrieveFromSlot(<em>number</em> slotNum, <em>number</em> amount)</td>
+      <td><em>boolean</em> success</td>
+      <td>Retrieves an itemstack from the player's inventory and puts it in the outputside inventory.</td>
+    </tr>
+  </tbody>
+</table>
