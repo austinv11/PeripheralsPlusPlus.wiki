@@ -15,6 +15,31 @@ The player interface allows interaction with a player's inventory. To interact w
       <td><em>playerInv</em> playerInventory | <em>boolean</em> success</td>
       <td>Returns a player inventory object linked to the passed player. If the interface does not have permission for that player, it will return false.</td>
     </tr>
+    <tr>
+      <td>setOutputSide(<em>string</em> direction)</td>
+      <td><em>nil</em></td>
+      <td>Sets the output side of the player interface to the passed direction. (north, south, east, west)</td>
+    </tr>
+    <tr>
+      <td>setOutputSide(<em>string</em> direction)</td>
+      <td><em>nil</em></td>
+      <td>Sets the output side of the player interface to the passed direction. (north, south, east, west)</td>
+    </tr>
+    <tr>
+      <td>setInputSide(<em>string</em> direction)</td>
+      <td><em>nil</em></td>
+      <td>Sets the input side of the player interface to the passed direction. (north, south, east, west)</td>
+    </tr>
+    <tr>
+      <td>getOutputSide()</td>
+      <td><em>string</em> outputSide</td>
+      <td>Returns the output side of the player interface. (north, south, east, west)</td>
+    </tr>
+    <tr>
+      <td>getInputSide()</td>
+      <td><em>string</em> inputSide</td>
+      <td>Returns the input side of the player interface. (north, south, east, west)</td>
+    </tr>
   </tbody>
 </table>
 
