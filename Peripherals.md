@@ -6,6 +6,7 @@
 * [ME Bridge](https://github.com/austinv11/PeripheralsPlusPlus/wiki/ME-Bridge)
 * [Ore Dictionary](https://github.com/austinv11/PeripheralsPlusPlus/wiki/Ore-Dictionary)
 * [Peripheral Container](https://github.com/austinv11/PeripheralsPlusPlus/wiki/Peripheral-Container)
+* [Player Interface](https://github.com/austinv11/PeripheralsPlusPlus/wiki/Player-Interface)
 * [Player Sensor](https://github.com/austinv11/PeripheralsPlusPlus/wiki/Player-Sensor)
 * [Speaker](https://github.com/austinv11/PeripheralsPlusPlus/wiki/Speaker)
 * [Turtle Teleporters](https://github.com/austinv11/PeripheralsPlusPlus/wiki/Turtle-Teleporter)
