@@ -1,5 +1,6 @@
 * [CC Villagers](https://github.com/austinv11/PeripheralsPlusPlus/wiki/CC-Villagers)
 * [Dynamic Mounts](https://github.com/austinv11/PeripheralsPlusPlus/wiki/Dynamic-Mount)
+* [Permissions Card](https://github.com/austinv11/PeripheralsPlusPlus/wiki/Permissions-Card)
 * [RF Turtle Charger](https://github.com/austinv11/PeripheralsPlusPlus/wiki/RF-Turtle-Charger)
 * [Smart Helmet](https://github.com/austinv11/PeripheralsPlusPlus/wiki/Smart-Helmets)
 * [Nano Swarm](https://github.com/austinv11/PeripheralsPlusPlus/wiki/Nano-Swarm)
