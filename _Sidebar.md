@@ -1,3 +1,5 @@
+# *THIS WIKI IS DEPRECATED, THE UPDATED WIKI IS LOCATED HERE: http://peripheralsplusplus.readthedocs.org *
+
 # Table of Contents
 * [Home Page](https://github.com/austinv11/PeripheralsPlusPlus/wiki)
 * [List of Peripherals](https://github.com/austinv11/PeripheralsPlusPlus/wiki/Peripherals)
